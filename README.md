@@ -1,0 +1,22 @@
+# Kira Model — KIRA Mini Slide
+KIRA AI Assistant 自製兩件式小型外殼系列。每版獨立，保留可編輯 CAD 原始碼、兩件 STL、STEP、裝配說明與數位驗證。
+
+| 版本 | 用途 | 本體長 × 寬 × 厚 | 含掛耳長 |
+|---|---|---|---|
+| [v1.0](versions/v1.0/README_zh-TW.md) | 喇叭與功放並排、較易接線 | 57 × 44.5 × 39.5 mm | 67 mm |
+| [v1.1](versions/v1.1/README_zh-TW.md) | 三層堆疊窄版 | 57 × 40.5 × 39.5 mm | 67 mm |
+| [v1.2](versions/v1.2/README_zh-TW.md) | 新增 XIAO ESP32-S3 Sense 攝影機，獨立 USB-C | 62 × 40.5 × 39.5 mm | 72 mm |
+
+![v1.2 裝配比較](versions/v1.2/preview/Kira_v1.2_preview.png)
+
+## 結構
+- `versions/v1.x/stl/`：2 個零件，主體和滑蓋。
+- `versions/v1.x/step/`：兩零件和閉合裝配 STEP。
+- `versions/v1.x/src/`：參數化 CadQuery 2.7 原始碼。
+- `versions/v1.x/qa/`：測試程式和實測數位日誌。
+- 各版預覽和繁中文件：版本目錄的 README。
+
+建議用 Bambu Studio 同時匯入同一版本的兩個 STL；PETG 適合滑動止退結構。請先試印、空殼測配，再安裝電子零件。所有模型目前都是數位原型，尚未驗收實物、電氣、熱管理及長期耐用性。v1.2 的 Sense 舊版官方 CAD 已數位驗證，現行 OV5640 請先確認實物。
+
+## 基礎硬體
+Seeed Studio XIAO 1.14" IPS Display ESP32-S3 Plus、MAX98357A、2030 8Ω 1W、523450 3.7V 1000mAh。v1.2 增加 XIAO ESP32-S3 Sense，以獨立 USB-C 供電，I²C 通訊需另寫韌體。原廠 CAD 參考由官方頁下載，未將原廠 STEP 檔收錄於此；渲染使用其形狀作裝配示意。各版外殼為本專案獨立參數化設計，未包含 MakerWorld 原模型。
