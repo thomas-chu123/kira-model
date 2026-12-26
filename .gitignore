@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+versions/*/src/models/
+versions/*/src/*_assembled.npz
+versions/*/qa/*.npz
+versions/*/qa/*.step

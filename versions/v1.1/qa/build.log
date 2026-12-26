@@ -1,0 +1,23 @@
+Cannot create cache home directory: '/home/agent/.cache/ezdxf', cache files will not be saved.
+See also issue https://github.com/mozman/ezdxf/issues/923.
+01_Kira_Mini_body valid True solids 1 volume 21106.7 bbox (67.003, 40.502, 39.503)
+02_Kira_Mini_slide_lid valid True solids 1 volume 4215.76 bbox (54.1, 37.3, 3.42)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+closed body-lid overlap 0.0
+lid slide 1 overlap (detent flex expected only near 0) 0.7104
+lid slide 2 overlap (detent flex expected only near 0) 0.0
+lid slide 5 overlap (detent flex expected only near 0) 0.0
+lid slide 10 overlap (detent flex expected only near 0) 0.0
+lid slide 20 overlap (detent flex expected only near 0) 0.0
+lid slide 30 overlap (detent flex expected only near 0) 0.0
+lid slide 40 overlap (detent flex expected only near 0) 0.0
+lid slide 50 overlap (detent flex expected only near 0) 0.0
+lid slide 55 overlap (detent flex expected only near 0) 0.0
+battery overlap 0.0 0.0
+speaker overlap 0.0 0.0
+amplifier overlap 0.0 0.0
+PCB overlap 0.0 0.0
+LCD overlap 0.0 0.0
+amp insertion samples 68 collisions 0 []
+speaker insertion samples 31 collisions 0 []

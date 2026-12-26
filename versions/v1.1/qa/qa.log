@@ -1,0 +1,19 @@
+manufacturer STEP surface intersections body 500 [(2, 274), (3, 226)] rigid 0
+manufacturer STEP surface intersections lid 0 [] rigid 0
+USB-C blocked 0 /99 []
+Grove blocked 0 /99 []
+SW2 blocked 0 /9
+SW3 blocked 0 /9
+Mic blocked 0 /9
+SW4 blocked 0 /9
+SW1 blocked 0 /9
+LED -5.82 side view {}
+XIAO mini button -5.82 side view {}
+LED 5.9 side view {}
+XIAO mini button 5.9 side view {}
+01_Kira_Mini_body.stl faces 11402 zero area 0 nonmanifold edges 0 min print z 0.0
+02_Kira_Mini_slide_lid.stl faces 6216 zero area 0 nonmanifold edges 0 min print z -9.17378768825974e-17
+PCB insertion sampled path 106 samples, overlaps 0 []
+Blender 4.3.2
+
+Blender quit
