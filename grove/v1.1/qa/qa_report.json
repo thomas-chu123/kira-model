@@ -1,0 +1,602 @@
+[
+  {
+    "check": "Single valid solid",
+    "value": 1,
+    "pass": true
+  },
+  {
+    "check": "Outer dimensions mm",
+    "value": [
+      76.98,
+      60.54,
+      30.5
+    ],
+    "pass": true
+  },
+  {
+    "check": "Case volume mm³",
+    "value": 22860.3,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Seeeduino PCB",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Grove shield PCB",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Mini USB",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component DC jack",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component DTR switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Main 3V3_5V switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Main reset",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component main Grove",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component main Grove",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component main ICSP",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component A0",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component A1",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component A2",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component A3",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component UART",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component D2",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component D3",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component D4",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component D5",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component D6",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component D7",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component D8",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component I2C1",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component I2C2",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component I2C3",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component I2C4",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Shield power switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Shield reset",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component Shield PWR LED",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Nominal component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB Mini USB",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB DC jack",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB DTR switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB Main 3V3_5V switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB Main reset",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Lower component vs upper PCB lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access DC plug",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access Mini USB plug",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access Lower DTR switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access Lower voltage switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access Lower RESET",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access Shield RESET",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access Shield voltage selector",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access A0 cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access A1 cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access A2 cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access A3 cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access UART vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access D2 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access D3 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access D4 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access D5 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access D6 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access D7 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access D8 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access I2C1 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access I2C2 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access I2C3 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Access I2C4 vertical cable corridor",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Mount pilot (15.24, 50.8)",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Mount pilot (66.04, 35.56)",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Mount pilot (66.04, 7.62)",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "PCB insertion lower PCB",
+    "value": {
+      "samples": 26,
+      "max_overlap": 0.0
+    },
+    "pass": true
+  },
+  {
+    "check": "PCB insertion upper PCB",
+    "value": {
+      "samples": 26,
+      "max_overlap": 0.0
+    },
+    "pass": true
+  },
+  {
+    "check": "Insertion component Seeeduino PCB",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component Mini USB",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component DC jack",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component DTR switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component Main 3V3_5V switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component Main reset",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component lower female header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component main Grove",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component main Grove",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component main ICSP",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component Grove shield PCB",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component A0",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component A1",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component A2",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component A3",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component UART",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component D2",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component D3",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component D4",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component D5",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component D6",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component D7",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component D8",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component I2C1",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component I2C2",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component I2C3",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component I2C4",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component Shield power switch",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component Shield reset",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component Shield PWR LED",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "Insertion component shield pin header",
+    "value": 0.0,
+    "pass": true
+  },
+  {
+    "check": "STL triangles",
+    "value": 7036,
+    "pass": true
+  },
+  {
+    "check": "Zero-area triangles",
+    "value": 0,
+    "pass": true
+  },
+  {
+    "check": "Nonmanifold edges",
+    "value": 0,
+    "pass": true
+  },
+  {
+    "check": "STL minimum Z",
+    "value": 0.0,
+    "pass": true
+  }
+]

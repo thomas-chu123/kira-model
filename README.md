@@ -20,3 +20,6 @@ KIRA AI Assistant 自製兩件式小型外殼系列。每版獨立，保留可�
 
 ## 基礎硬體
 Seeed Studio XIAO 1.14" IPS Display ESP32-S3 Plus、MAX98357A、2030 8Ω 1W、523450 3.7V 1000mAh。v1.2 增加 XIAO ESP32-S3 Sense，以獨立 USB-C 供電，I²C 通訊需另寫韌體。原廠 CAD 參考由官方頁下載，未將原廠 STEP 檔收錄於此；渲染使用其形狀作裝配示意。各版外殼為本專案獨立參數化設計，未包含 MakerWorld 原模型。
+
+## Grove Dock 擴充底座
+Seeeduino v3.0 + Grove Base Shield V2.1 的一體式開放外殼，供 Kira 串接外部 Grove 感測器。[查看三版機構設計與最新版 v1.2](grove/README.md)。
