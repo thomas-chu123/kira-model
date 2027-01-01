@@ -1,0 +1,279 @@
+﻿Favorite,Parameter,Expression,Value_mm,Description
+Yes,Body_Depth,38 mm,38,Housing front to lid seam Z
+Yes,Case_Length,60 mm,60,"Housing length X, excluding lanyard"
+Yes,Case_Width,41.1 mm,41.1,Housing width Y
+Yes,End_Wall_Thickness,3.9 mm,3.9,USB/Grove end wall thickness X
+Yes,Front_Panel_Thickness,2.4 mm,2.4,Front face thickness Z
+Yes,Grove_Height,8 mm,8,Grove: Height in local profile frame (mm)
+Yes,Grove_Width,14.2 mm,14.2,Grove: Width in local profile frame (mm)
+Yes,Grove_X,0 mm,0,Grove: X in local profile frame (mm)
+Yes,Grove_Y,8.68 mm,8.68,Grove: Y in local profile frame (mm)
+Yes,LCD_Actual_Height,17.62 mm,17.62,"Measured LCD envelope, reference only"
+Yes,LCD_Actual_Width,32.17 mm,32.17,"Measured LCD envelope, reference only"
+Yes,LCD_Height,19 mm,19,Front window total Y height
+Yes,LCD_Width,33.1 mm,33.1,Front window total X width
+Yes,LCD_X,6.705 mm,6.705,Front window center X
+Yes,LCD_Y,0 mm,0,Front window center Y
+Yes,Lid_Thickness,2.5 mm,2.5,Back lid thickness Z
+Yes,PCB_Screw1_X,-20.85 mm,-20.85,Housing PCB screw 1 center X
+Yes,PCB_Screw1_Y,-10 mm,-10,Housing PCB screw 1 center Y
+Yes,PCB_Screw2_X,-20.85 mm,-20.85,Housing PCB screw 2 center X
+Yes,PCB_Screw2_Y,10 mm,10,Housing PCB screw 2 center Y
+Yes,PH2_Height,9.5 mm,9.5,Divider passage Z height
+Yes,PH2_Width,11.8 mm,11.8,Divider passage X width
+Yes,PH2_X,-9.3 mm,-9.3,Divider passage location global X
+Yes,PH2_Y,11.55 mm,11.55,Divider passage center height global Z
+Yes,Print_Clearance,0.3 mm,0.3,"Radial button running clearance, not universal printer compensation"
+Yes,Screw_Diameter,2.3 mm,2.3,Nominal self-tapping screw diameter
+Yes,Screw_Pilot_Diameter,Screw_Diameter - 0.26 mm,2.04,Pilot hole diameter; verify with print coupon
+Yes,Third_Screw_X,-0.35 mm,-0.35,"Third screw center X, external of PCB"
+Yes,Third_Screw_Y,13.85 mm,13.85,Third screw center Y
+Yes,USB_C_Height,8.2 mm,8.2,USB_C: Height in local profile frame (mm)
+Yes,USB_C_Width,13.5 mm,13.5,USB_C: Width in local profile frame (mm)
+Yes,USB_C_X,0 mm,0,USB_C: X in local profile frame (mm)
+Yes,USB_C_Y,8.375 mm,8.375,USB_C: Y in local profile frame (mm)
+Yes,USR1_X,-14.35 mm,-14.35,Front USR1 hole center X
+Yes,USR1_Y,-7 mm,-7.0,Front USR1 hole center Y
+Yes,USR2_X,-14.35 mm,-14.35,Front USR2 hole center X
+Yes,USR2_Y,7 mm,7.0,Front USR2 hole center Y
+Yes,USR3_X,-15.05 mm,-15.05,Button-side face horizontal coordinate global X
+Yes,USR3_Y,7.55 mm,7.55,Button-side face vertical coordinate global Z
+Yes,Wall_Thickness,2.4 mm,2.4,Long side wall thickness Y
+,Amp_Vent1_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Amp_Vent1_Height,1.35 mm,1.35,Amp_Vent1: Height in local profile frame (mm)
+,Amp_Vent1_Radius,0.65 mm,0.65,Amp_Vent1: Radius in local profile frame (mm)
+,Amp_Vent1_Width,6 mm,6.0,Amp_Vent1: Width in local profile frame (mm)
+,Amp_Vent1_X,11 mm,11,Amp_Vent1: X in local profile frame (mm)
+,Amp_Vent1_Y,-9 mm,-9,Amp_Vent1: Y in local profile frame (mm)
+,Amp_Vent2_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Amp_Vent2_Height,1.35 mm,1.35,Amp_Vent2: Height in local profile frame (mm)
+,Amp_Vent2_Radius,0.65 mm,0.65,Amp_Vent2: Radius in local profile frame (mm)
+,Amp_Vent2_Width,6 mm,6.0,Amp_Vent2: Width in local profile frame (mm)
+,Amp_Vent2_X,11 mm,11,Amp_Vent2: X in local profile frame (mm)
+,Amp_Vent2_Y,-5 mm,-5,Amp_Vent2: Y in local profile frame (mm)
+,Amp_Vent3_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Amp_Vent3_Height,1.35 mm,1.35,Amp_Vent3: Height in local profile frame (mm)
+,Amp_Vent3_Radius,0.65 mm,0.65,Amp_Vent3: Radius in local profile frame (mm)
+,Amp_Vent3_Width,6 mm,6.0,Amp_Vent3: Width in local profile frame (mm)
+,Amp_Vent3_X,11 mm,11,Amp_Vent3: X in local profile frame (mm)
+,Amp_Vent3_Y,-1 mm,-1,Amp_Vent3: Y in local profile frame (mm)
+,Amp_Vent4_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Amp_Vent4_Height,1.35 mm,1.35,Amp_Vent4: Height in local profile frame (mm)
+,Amp_Vent4_Radius,0.65 mm,0.65,Amp_Vent4: Radius in local profile frame (mm)
+,Amp_Vent4_Width,6 mm,6.0,Amp_Vent4: Width in local profile frame (mm)
+,Amp_Vent4_X,11 mm,11,Amp_Vent4: X in local profile frame (mm)
+,Amp_Vent4_Y,3 mm,3.0,Amp_Vent4: Y in local profile frame (mm)
+,Amp_Vent5_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Amp_Vent5_Height,1.35 mm,1.35,Amp_Vent5: Height in local profile frame (mm)
+,Amp_Vent5_Radius,0.65 mm,0.65,Amp_Vent5: Radius in local profile frame (mm)
+,Amp_Vent5_Width,6 mm,6.0,Amp_Vent5: Width in local profile frame (mm)
+,Amp_Vent5_X,11 mm,11,Amp_Vent5: X in local profile frame (mm)
+,Amp_Vent5_Y,7 mm,7.0,Amp_Vent5: Y in local profile frame (mm)
+,BOOT_Access_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,BOOT_Access_Height,3.4 mm,3.4,BOOT_Access: Height in local profile frame (mm)
+,BOOT_Access_Radius,1.5 mm,1.5,BOOT_Access: Radius in local profile frame (mm)
+,BOOT_Access_Width,6 mm,6.0,BOOT_Access: Width in local profile frame (mm)
+,BOOT_Access_X,20.45 mm,20.45,BOOT_Access: X in local profile frame (mm)
+,BOOT_Access_Y,5.83 mm,5.83,BOOT_Access: Y in local profile frame (mm)
+,Battery_Divider_Depth,33.3 mm,33.3,Battery_Divider: Depth in local profile frame (mm)
+,Battery_Divider_Height,1.2 mm,1.2,Battery_Divider: Height in local profile frame (mm)
+,Battery_Divider_Width,52.6 mm,52.6,Battery_Divider: Width in local profile frame (mm)
+,Battery_Divider_X,0 mm,0,Battery_Divider: X in local profile frame (mm)
+,Battery_Divider_Y,-14.4 mm,-14.4,Battery_Divider: Y in local profile frame (mm)
+,Battery_Divider_Z,2.2 mm,2.2,Battery_Divider: Z in local profile frame (mm)
+,Button_Bore_Diameter,Button_Stem_Diameter + 2 * Print_Clearance,5.2,Running bore diameter
+,Button_Flange_Diameter,6.3 mm,6.3,Printed captive flange diameter
+,Button_Flange_Pocket_Diameter,Button_Flange_Diameter + 2 * ( Print_Clearance + 0.05 mm ),7,Captive flange relief diameter
+,Button_Pin_Diameter,2.1 mm,2.1,Printed activation tip diameter
+,Button_Stem_Diameter,4.6 mm,4.6,Printed button stem diameter
+,Case_Corner_Radius,2.4 mm,2.4,Outer corners radius
+,Case_X,0 mm,0,"Front XY datum, housing center X"
+,Case_Y,-3.65 mm,-3.65,"Front XY datum, housing center Y"
+,Clamp_Hole_Depth,2.7 mm,2.7,Clamp_Hole: Depth in local profile frame (mm)
+,Clamp_Hole_Diameter,Clamp_Screw_Clearance_Diameter,2.7,"Individual hole diameter, default linked to shared standard"
+,Clamp_Hole_Z,7.4 mm,7.4,Clamp_Hole: Z in local profile frame (mm)
+,Clamp_Pin_Depth,1.45 mm,1.45,Clamp_Pin: Depth in local profile frame (mm)
+,Clamp_Pin_Diameter,2 mm,2,Clamp_Pin: Diameter in local profile frame (mm)
+,Clamp_Pin_X,-0.35 mm,-0.35,Clamp_Pin: X in local profile frame (mm)
+,Clamp_Pin_Y,10 mm,10,Clamp_Pin: Y in local profile frame (mm)
+,Clamp_Pin_Z,4.65 mm,4.65,Clamp_Pin: Z in local profile frame (mm)
+,Clamp_Screw_Clearance_Diameter,Screw_Diameter + 0.4 mm,2.7,Clamp clearance
+,Divider_Grove_End_Depth,24.9 mm,24.9,Divider_Grove_End: Depth in local profile frame (mm)
+,Divider_Grove_End_Height,1.6 mm,1.6,Divider_Grove_End: Height in local profile frame (mm)
+,Divider_Grove_End_Width,8 mm,8,Divider_Grove_End: Width in local profile frame (mm)
+,Divider_Grove_End_X,-23 mm,-23.0,Divider_Grove_End: X in local profile frame (mm)
+,Divider_Grove_End_Y,-14.4 mm,-14.4,Divider_Grove_End: Y in local profile frame (mm)
+,Divider_Grove_End_Z,10.8 mm,10.8,Divider_Grove_End: Z in local profile frame (mm)
+,Divider_USB_End_Depth,24.9 mm,24.9,Divider_USB_End: Depth in local profile frame (mm)
+,Divider_USB_End_Height,1.6 mm,1.6,Divider_USB_End: Height in local profile frame (mm)
+,Divider_USB_End_Width,8 mm,8,Divider_USB_End: Width in local profile frame (mm)
+,Divider_USB_End_X,23 mm,23.0,Divider_USB_End: X in local profile frame (mm)
+,Divider_USB_End_Y,-14.4 mm,-14.4,Divider_USB_End: Y in local profile frame (mm)
+,Divider_USB_End_Z,10.8 mm,10.8,Divider_USB_End: Z in local profile frame (mm)
+,Grove_Depth,7.5 mm,7.5,Grove: Depth in local profile frame (mm)
+,Grove_Radius,0.9 mm,0.9,Grove: Radius in local profile frame (mm)
+,Grove_Z,-30.5 mm,-30.5,Grove: Z in local profile frame (mm)
+,LCD_Actual_X,6.705 mm,6.705,"Assumed physical LCD center X, fit photo"
+,LCD_Actual_Y,0 mm,0,"Assumed physical LCD center Y, fit photo"
+,LCD_Depth,Front_Panel_Thickness + 3.1 mm,5.5,Extruded cut depth
+,LCD_Radius,0.2 mm,0.2,Front window corner radius
+,LCD_Z,-0.5 mm,-0.5,"Cut start Z, slight overrun in front"
+,Lanyard_Hole_Depth,6.4 mm,6.4,Lanyard_Hole: Depth in local profile frame (mm)
+,Lanyard_Hole_Diameter,5.6 mm,5.6,Lanyard_Hole: Diameter in local profile frame (mm)
+,Lanyard_Hole_X,-33 mm,-33,Lanyard_Hole: X in local profile frame (mm)
+,Lanyard_Hole_Y,-17.4 mm,-17.4,Lanyard_Hole: Y in local profile frame (mm)
+,Lanyard_Hole_Z,-0.2 mm,-0.2,Lanyard_Hole: Z in local profile frame (mm)
+,Lid_Clearance1_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Lid_Clearance1_Diameter,Screw_Clearance_Diameter,3,"Individual hole diameter, default linked to shared standard"
+,Lid_Clearance2_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Lid_Clearance2_Diameter,Screw_Clearance_Diameter,3,"Individual hole diameter, default linked to shared standard"
+,Lid_Clearance3_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Lid_Clearance3_Diameter,Screw_Clearance_Diameter,3,"Individual hole diameter, default linked to shared standard"
+,Lid_Clearance4_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Lid_Clearance4_Diameter,Screw_Clearance_Diameter,3,"Individual hole diameter, default linked to shared standard"
+,Lid_Corner_Radius,2.25 mm,2.25,Lid corners radius
+,Lid_Pilot1_Depth,5.5 mm,5.5,"Individual cut depth, default linked to shared standard"
+,Lid_Pilot1_Diameter,Screw_Pilot_Diameter,2.04,"Individual hole diameter, default linked to shared standard"
+,Lid_Pilot2_Depth,5.5 mm,5.5,"Individual cut depth, default linked to shared standard"
+,Lid_Pilot2_Diameter,Screw_Pilot_Diameter,2.04,"Individual hole diameter, default linked to shared standard"
+,Lid_Pilot3_Depth,5.5 mm,5.5,"Individual cut depth, default linked to shared standard"
+,Lid_Pilot3_Diameter,Screw_Pilot_Diameter,2.04,"Individual hole diameter, default linked to shared standard"
+,Lid_Pilot4_Depth,5.5 mm,5.5,"Individual cut depth, default linked to shared standard"
+,Lid_Pilot4_Diameter,Screw_Pilot_Diameter,2.04,"Individual hole diameter, default linked to shared standard"
+,Lid_Screw1_X,-27.4 mm,-27.4,Back lid and housing screw 1 center X
+,Lid_Screw1_Y,-9 mm,-9,Back lid and housing screw 1 center Y
+,Lid_Screw2_X,-27.4 mm,-27.4,Back lid and housing screw 2 center X
+,Lid_Screw2_Y,9 mm,9,Back lid and housing screw 2 center Y
+,Lid_Screw3_X,27.4 mm,27.4,Back lid and housing screw 3 center X
+,Lid_Screw3_Y,-9 mm,-9,Back lid and housing screw 3 center Y
+,Lid_Screw4_X,27.4 mm,27.4,Back lid and housing screw 4 center X
+,Lid_Screw4_Y,9 mm,9,Back lid and housing screw 4 center Y
+,Microphone_Depth,5.5 mm,5.5,Microphone: Depth in local profile frame (mm)
+,Microphone_Diameter,3.3 mm,3.3,Microphone: Diameter in local profile frame (mm)
+,Microphone_Pocket_Depth,3.25 mm,3.25,Microphone_Pocket: Depth in local profile frame (mm)
+,Microphone_Pocket_Height,4 mm,4,Microphone_Pocket: Height in local profile frame (mm)
+,Microphone_Pocket_Radius,0.7 mm,0.7,Microphone_Pocket: Radius in local profile frame (mm)
+,Microphone_Pocket_Width,8.5 mm,8.5,Microphone_Pocket: Width in local profile frame (mm)
+,Microphone_Pocket_Z,1.75 mm,1.75,Microphone_Pocket: Z in local profile frame (mm)
+,Microphone_X,-14.35 mm,-14.35,Microphone: X in local profile frame (mm)
+,Microphone_Y,0 mm,0,Microphone: Y in local profile frame (mm)
+,Microphone_Z,-0.5 mm,-0.5,Microphone: Z in local profile frame (mm)
+,PCB_Actual_Hole1_Depth,1.7 mm,1.7,PCB_Actual_Hole1: Depth in local profile frame (mm)
+,PCB_Actual_Hole1_Diameter,PCB_Hole_Diameter,2.5,"Individual hole diameter, default linked to shared standard"
+,PCB_Actual_Hole1_X,-20.85 mm,-20.85,PCB_Actual_Hole1: X in local profile frame (mm)
+,PCB_Actual_Hole1_Y,-10 mm,-10,PCB_Actual_Hole1: Y in local profile frame (mm)
+,PCB_Actual_Hole1_Z,4.4 mm,4.4,PCB_Actual_Hole1: Z in local profile frame (mm)
+,PCB_Actual_Hole2_Depth,1.7 mm,1.7,PCB_Actual_Hole2: Depth in local profile frame (mm)
+,PCB_Actual_Hole2_Diameter,PCB_Hole_Diameter,2.5,"Individual hole diameter, default linked to shared standard"
+,PCB_Actual_Hole2_X,-20.85 mm,-20.85,PCB_Actual_Hole2: X in local profile frame (mm)
+,PCB_Actual_Hole2_Y,10 mm,10,PCB_Actual_Hole2: Y in local profile frame (mm)
+,PCB_Actual_Hole2_Z,4.4 mm,4.4,PCB_Actual_Hole2: Z in local profile frame (mm)
+,PCB_Actual_Hole3_Depth,1.7 mm,1.7,PCB_Actual_Hole3: Depth in local profile frame (mm)
+,PCB_Actual_Hole3_Diameter,PCB_Hole_Diameter,2.5,"Individual hole diameter, default linked to shared standard"
+,PCB_Actual_Hole3_X,-0.35 mm,-0.35,PCB_Actual_Hole3: X in local profile frame (mm)
+,PCB_Actual_Hole3_Y,-10 mm,-10,PCB_Actual_Hole3: Y in local profile frame (mm)
+,PCB_Actual_Hole3_Z,4.4 mm,4.4,PCB_Actual_Hole3: Z in local profile frame (mm)
+,PCB_Actual_Hole4_Depth,1.7 mm,1.7,PCB_Actual_Hole4: Depth in local profile frame (mm)
+,PCB_Actual_Hole4_Diameter,PCB_Hole_Diameter,2.5,"Individual hole diameter, default linked to shared standard"
+,PCB_Actual_Hole4_X,-0.35 mm,-0.35,PCB_Actual_Hole4: X in local profile frame (mm)
+,PCB_Actual_Hole4_Y,10 mm,10,PCB_Actual_Hole4: Y in local profile frame (mm)
+,PCB_Actual_Hole4_Z,4.4 mm,4.4,PCB_Actual_Hole4: Z in local profile frame (mm)
+,PCB_Hole_Diameter,2.5 mm,2.5,Manufacturer PCB nominal mounting hole diameter
+,PCB_Mount_Height,4.48 mm,4.48,Top of PCB support posts
+,PCB_Outline_Depth,1.51 mm,1.51,PCB_Outline: Depth in local profile frame (mm)
+,PCB_Outline_Height,25 mm,25,PCB_Outline: Height in local profile frame (mm)
+,PCB_Outline_Width,46.7 mm,46.7,PCB_Outline: Width in local profile frame (mm)
+,PCB_Outline_X,0 mm,0,PCB_Outline: X in local profile frame (mm)
+,PCB_Outline_Y,0 mm,0,PCB_Outline: Y in local profile frame (mm)
+,PCB_Outline_Z,4.485 mm,4.485,PCB_Outline: Z in local profile frame (mm)
+,PCB_Pilot1_Depth,PCB_Mount_Height - PCB_Pilot1_Z + 0.22 mm,3.35,"Individual cut depth, default linked to shared standard"
+,PCB_Pilot1_Diameter,Screw_Pilot_Diameter,2.04,"Individual hole diameter, default linked to shared standard"
+,PCB_Pilot1_Z,1.35 mm,1.35,PCB_Pilot1: Z in local profile frame (mm)
+,PCB_Pilot2_Depth,PCB_Mount_Height - PCB_Pilot2_Z + 0.22 mm,3.35,"Individual cut depth, default linked to shared standard"
+,PCB_Pilot2_Diameter,Screw_Pilot_Diameter,2.04,"Individual hole diameter, default linked to shared standard"
+,PCB_Pilot2_Z,1.35 mm,1.35,PCB_Pilot2: Z in local profile frame (mm)
+,PH2_Cut_Y,-13.725 mm,-13.725,Through ledge cut center global Y
+,PH2_Depth,2.95 mm,2.95,"Through divider and adjacent carrier ledge, Y"
+,PH2_Divider_Cut_Y,-14.4 mm,-14.4,Initial divider cut center global Y
+,PH2_Divider_Depth,1.6 mm,1.6,Initial divider cut depth Y
+,Power_Slider_Depth,4.7 mm,4.7,Power_Slider: Depth in local profile frame (mm)
+,Power_Slider_Height,4.2 mm,4.2,Power_Slider: Height in local profile frame (mm)
+,Power_Slider_Radius,0.7 mm,0.7,Power_Slider: Radius in local profile frame (mm)
+,Power_Slider_Width,7.8 mm,7.8,Power_Slider: Width in local profile frame (mm)
+,Power_Slider_X,-7.35 mm,-7.35,Power_Slider: X in local profile frame (mm)
+,Power_Slider_Y,6.75 mm,6.75,Power_Slider: Y in local profile frame (mm)
+,Power_Slider_Z,-17.4 mm,-17.4,Power_Slider: Z in local profile frame (mm)
+,RESET_Access_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,RESET_Access_Height,3.4 mm,3.4,RESET_Access: Height in local profile frame (mm)
+,RESET_Access_Radius,1.5 mm,1.5,RESET_Access: Radius in local profile frame (mm)
+,RESET_Access_Width,6 mm,6.0,RESET_Access: Width in local profile frame (mm)
+,RESET_Access_X,20.45 mm,20.45,RESET_Access: X in local profile frame (mm)
+,RESET_Access_Y,-5.88 mm,-5.88,RESET_Access: Y in local profile frame (mm)
+,Screw_Boss_Diameter,4.9 mm,4.9,Ordinary screw boss outside diameter
+,Screw_Clearance_Diameter,Screw_Diameter + 0.7 mm,3,Back lid clearance
+,Speaker_Slot1_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Speaker_Slot1_Height,14 mm,14.0,Speaker_Slot1: Height in local profile frame (mm)
+,Speaker_Slot1_Radius,0.7 mm,0.7,Speaker_Slot1: Radius in local profile frame (mm)
+,Speaker_Slot1_Width,1.5 mm,1.5,Speaker_Slot1: Width in local profile frame (mm)
+,Speaker_Slot1_X,-9 mm,-9,Speaker_Slot1: X in local profile frame (mm)
+,Speaker_Slot1_Y,-1.6 mm,-1.6,Speaker_Slot1: Y in local profile frame (mm)
+,Speaker_Slot2_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Speaker_Slot2_Height,14 mm,14.0,Speaker_Slot2: Height in local profile frame (mm)
+,Speaker_Slot2_Radius,0.7 mm,0.7,Speaker_Slot2: Radius in local profile frame (mm)
+,Speaker_Slot2_Width,1.5 mm,1.5,Speaker_Slot2: Width in local profile frame (mm)
+,Speaker_Slot2_X,-6 mm,-6.0,Speaker_Slot2: X in local profile frame (mm)
+,Speaker_Slot2_Y,-1.6 mm,-1.6,Speaker_Slot2: Y in local profile frame (mm)
+,Speaker_Slot3_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Speaker_Slot3_Height,14 mm,14.0,Speaker_Slot3: Height in local profile frame (mm)
+,Speaker_Slot3_Radius,0.7 mm,0.7,Speaker_Slot3: Radius in local profile frame (mm)
+,Speaker_Slot3_Width,1.5 mm,1.5,Speaker_Slot3: Width in local profile frame (mm)
+,Speaker_Slot3_X,-3 mm,-3.0,Speaker_Slot3: X in local profile frame (mm)
+,Speaker_Slot3_Y,-1.6 mm,-1.6,Speaker_Slot3: Y in local profile frame (mm)
+,Speaker_Slot4_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Speaker_Slot4_Height,14 mm,14.0,Speaker_Slot4: Height in local profile frame (mm)
+,Speaker_Slot4_Radius,0.7 mm,0.7,Speaker_Slot4: Radius in local profile frame (mm)
+,Speaker_Slot4_Width,1.5 mm,1.5,Speaker_Slot4: Width in local profile frame (mm)
+,Speaker_Slot4_X,0 mm,0,Speaker_Slot4: X in local profile frame (mm)
+,Speaker_Slot4_Y,-1.6 mm,-1.6,Speaker_Slot4: Y in local profile frame (mm)
+,Speaker_Slot5_Depth,Lid_Thickness + 0.4 mm,2.9,"Individual cut depth, default linked to shared standard"
+,Speaker_Slot5_Height,14 mm,14.0,Speaker_Slot5: Height in local profile frame (mm)
+,Speaker_Slot5_Radius,0.7 mm,0.7,Speaker_Slot5: Radius in local profile frame (mm)
+,Speaker_Slot5_Width,1.5 mm,1.5,Speaker_Slot5: Width in local profile frame (mm)
+,Speaker_Slot5_X,3 mm,3.0,Speaker_Slot5: X in local profile frame (mm)
+,Speaker_Slot5_Y,-1.6 mm,-1.6,Speaker_Slot5: Y in local profile frame (mm)
+,Third_Driver_Relief_Depth,Body_Depth + 0.2 mm - Third_Screw_Boss_Height - Third_Head_Relief_Depth,25.8,"Third driver access depth, linked to body depth"
+,Third_Driver_Relief_Diameter,3.2 mm,3.2,Third_Driver_Relief: Diameter in local profile frame (mm)
+,Third_Head_Relief_Depth,4.9 mm,4.9,Third_Head_Relief: Depth in local profile frame (mm)
+,Third_Head_Relief_Diameter,4.4 mm,4.4,Third_Head_Relief: Diameter in local profile frame (mm)
+,Third_Pilot_Depth,Third_Screw_Boss_Height - Third_Pilot_Z + 0.2 mm,3.25,"Individual cut depth, default linked to shared standard"
+,Third_Pilot_Diameter,Screw_Pilot_Diameter,2.04,"Individual hole diameter, default linked to shared standard"
+,Third_Pilot_Z,4.45 mm,4.45,Third_Pilot: Z in local profile frame (mm)
+,Third_Screw_Boss_Diameter,5.3 mm,5.3,Third screw boss outside diameter
+,Third_Screw_Boss_Height,7.5 mm,7.5,Third screw boss top Z
+,USB_C_Depth,6 mm,6.0,USB_C: Depth in local profile frame (mm)
+,USB_C_Radius,1 mm,1,USB_C: Radius in local profile frame (mm)
+,USB_C_Z,24.5 mm,24.5,USB_C: Z in local profile frame (mm)
+,USR1_Activation_Pin_Depth,0.65 mm,0.65,USR1_Activation_Pin: Depth in local profile frame (mm)
+,USR1_Activation_Pin_Z,2.05 mm,2.05,USR1_Activation_Pin: Z in local profile frame (mm)
+,USR1_Depth,Front_Panel_Thickness + 3.1 mm,5.5,"Individual cut depth, default linked to shared standard"
+,USR1_Diameter,Button_Bore_Diameter,5.2,"Individual hole diameter, default linked to shared standard"
+,USR1_Pocket_Depth,3.85 mm,3.85,USR1_Pocket: Depth in local profile frame (mm)
+,USR1_Pocket_Diameter,Button_Flange_Pocket_Diameter,7,"Individual hole diameter, default linked to shared standard"
+,USR1_Pocket_Z,1.15 mm,1.15,USR1_Pocket: Z in local profile frame (mm)
+,USR1_Z,-0.5 mm,-0.5,USR1: Z in local profile frame (mm)
+,USR2_Activation_Pin_Depth,0.65 mm,0.65,USR2_Activation_Pin: Depth in local profile frame (mm)
+,USR2_Activation_Pin_Z,2.05 mm,2.05,USR2_Activation_Pin: Z in local profile frame (mm)
+,USR2_Depth,Front_Panel_Thickness + 3.1 mm,5.5,"Individual cut depth, default linked to shared standard"
+,USR2_Diameter,Button_Bore_Diameter,5.2,"Individual hole diameter, default linked to shared standard"
+,USR2_Pocket_Depth,3.85 mm,3.85,USR2_Pocket: Depth in local profile frame (mm)
+,USR2_Pocket_Diameter,Button_Flange_Pocket_Diameter,7,"Individual hole diameter, default linked to shared standard"
+,USR2_Pocket_Z,1.15 mm,1.15,USR2_Pocket: Z in local profile frame (mm)
+,USR2_Z,-0.5 mm,-0.5,USR2: Z in local profile frame (mm)
+,USR3_Activation_Pin_Depth,1.6 mm,1.6,USR3_Activation_Pin: Depth in local profile frame (mm)
+,USR3_Activation_Pin_Z,2.05 mm,2.05,USR3_Activation_Pin: Z in local profile frame (mm)
+,USR3_Depth,5.5 mm,5.5,USR3: Depth in local profile frame (mm)
+,USR3_Diameter,Button_Bore_Diameter,5.2,"Individual hole diameter, default linked to shared standard"
+,USR3_Pocket_Depth,3.85 mm,3.85,USR3_Pocket: Depth in local profile frame (mm)
+,USR3_Pocket_Diameter,Button_Flange_Pocket_Diameter,7,"Individual hole diameter, default linked to shared standard"
+,USR3_Pocket_Z,1.15 mm,1.15,USR3_Pocket: Z in local profile frame (mm)
+,USR3_Z,-0.5 mm,-0.5,USR3: Z in local profile frame (mm)

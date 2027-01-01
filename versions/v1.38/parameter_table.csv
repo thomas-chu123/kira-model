@@ -1,0 +1,231 @@
+Name,Expression,Unit,Meaning
+Case_X,0 mm,mm,"Front XY datum, housing center X"
+Case_Y,-3.65 mm,mm,"Front XY datum, housing center Y"
+Case_Length,60 mm,mm,"Housing length X, excluding lanyard"
+Case_Width,41.1 mm,mm,Housing width Y
+Body_Depth,38 mm,mm,Housing front to lid seam Z
+Wall_Thickness,2.4 mm,mm,Long side wall thickness Y
+End_Wall_Thickness,3.9 mm,mm,USB/Grove end wall thickness X
+Front_Panel_Thickness,2.4 mm,mm,Front face thickness Z
+Lid_Thickness,2.5 mm,mm,Back lid thickness Z
+Case_Corner_Radius,2.4 mm,mm,Outer corners radius
+Lid_Corner_Radius,2.25 mm,mm,Lid corners radius
+Screw_Diameter,2.3 mm,mm,Nominal self-tapping screw diameter
+Screw_Pilot_Diameter,Screw_Diameter - 0.26 mm,mm,Pilot hole diameter; verify with print coupon
+Screw_Boss_Diameter,4.9 mm,mm,Ordinary screw boss outside diameter
+Screw_Clearance_Diameter,Screw_Diameter + 0.7 mm,mm,Back lid clearance
+Clamp_Screw_Clearance_Diameter,Screw_Diameter + 0.4 mm,mm,Clamp clearance
+Print_Clearance,0.3 mm,mm,"Radial button running clearance, not universal printer compensation"
+Button_Stem_Diameter,4.6 mm,mm,Printed button stem diameter
+Button_Flange_Diameter,6.3 mm,mm,Printed captive flange diameter
+Button_Pin_Diameter,2.1 mm,mm,Printed activation tip diameter
+Button_Bore_Diameter,Button_Stem_Diameter + 2 * Print_Clearance,mm,Running bore diameter
+Button_Flange_Pocket_Diameter,Button_Flange_Diameter + 2 * (Print_Clearance + 0.05 mm),mm,Captive flange relief diameter
+PCB_Mount_Height,4.48 mm,mm,Top of PCB support posts
+LCD_X,6.705 mm,mm,Front window center X
+LCD_Y,0 mm,mm,Front window center Y
+LCD_Width,33.1 mm,mm,Front window total X width
+LCD_Height,19 mm,mm,Front window total Y height
+LCD_Radius,0.2 mm,mm,Front window corner radius
+LCD_Z,-0.5 mm,mm,"Cut start Z, slight overrun in front"
+LCD_Depth,Front_Panel_Thickness + 3.1 mm,mm,Extruded cut depth
+USR3_X,-15.05 mm,mm,Button-side face horizontal coordinate global X
+USR3_Y,7.55 mm,mm,Button-side face vertical coordinate global Z
+PH2_X,-9.3 mm,mm,Divider passage location global X
+PH2_Y,11.55 mm,mm,Divider passage center height global Z
+PH2_Width,11.8 mm,mm,Divider passage X width
+PH2_Height,9.5 mm,mm,Divider passage Z height
+PH2_Depth,2.95 mm,mm,"Through divider and adjacent carrier ledge, Y"
+PH2_Divider_Depth,1.6 mm,mm,Initial divider cut depth Y
+PH2_Cut_Y,-13.725 mm,mm,Through ledge cut center global Y
+PH2_Divider_Cut_Y,-14.4 mm,mm,Initial divider cut center global Y
+Third_Screw_X,-0.35 mm,mm,"Third screw center X, external of PCB"
+Third_Screw_Y,13.85 mm,mm,Third screw center Y
+Third_Screw_Boss_Height,7.5 mm,mm,Third screw boss top Z
+Third_Screw_Boss_Diameter,5.3 mm,mm,Third screw boss outside diameter
+LCD_Actual_Width,32.17 mm,mm,"Measured LCD envelope, reference only"
+LCD_Actual_Height,17.62 mm,mm,"Measured LCD envelope, reference only"
+LCD_Actual_X,6.705 mm,mm,"Assumed physical LCD center X, fit photo"
+LCD_Actual_Y,0 mm,mm,"Assumed physical LCD center Y, fit photo"
+PCB_Hole_Diameter,2.5 mm,mm,Manufacturer PCB nominal mounting hole diameter
+PCB_Screw1_X,-20.85 mm,mm,Housing PCB screw 1 center X
+PCB_Screw1_Y,-10 mm,mm,Housing PCB screw 1 center Y
+PCB_Screw2_X,-20.85 mm,mm,Housing PCB screw 2 center X
+PCB_Screw2_Y,10 mm,mm,Housing PCB screw 2 center Y
+Lid_Screw1_X,-27.4 mm,mm,Back lid and housing screw 1 center X
+Lid_Screw1_Y,-9 mm,mm,Back lid and housing screw 1 center Y
+Lid_Screw2_X,-27.4 mm,mm,Back lid and housing screw 2 center X
+Lid_Screw2_Y,9 mm,mm,Back lid and housing screw 2 center Y
+Lid_Screw3_X,27.4 mm,mm,Back lid and housing screw 3 center X
+Lid_Screw3_Y,-9 mm,mm,Back lid and housing screw 3 center Y
+Lid_Screw4_X,27.4 mm,mm,Back lid and housing screw 4 center X
+Lid_Screw4_Y,9 mm,mm,Back lid and housing screw 4 center Y
+USR1_X,-14.35 mm,mm,Front USR1 hole center X
+USR1_Y,-7 mm,mm,Front USR1 hole center Y
+USR2_X,-14.35 mm,mm,Front USR2 hole center X
+USR2_Y,7 mm,mm,Front USR2 hole center Y
+USR1_Z,-0.5 mm,mm,USR1: Z in local profile frame (mm)
+USR1_Pocket_Z,1.15 mm,mm,USR1_Pocket: Z in local profile frame (mm)
+USR1_Pocket_Depth,3.85 mm,mm,USR1_Pocket: Depth in local profile frame (mm)
+USR2_Z,-0.5 mm,mm,USR2: Z in local profile frame (mm)
+USR2_Pocket_Z,1.15 mm,mm,USR2_Pocket: Z in local profile frame (mm)
+USR2_Pocket_Depth,3.85 mm,mm,USR2_Pocket: Depth in local profile frame (mm)
+Microphone_X,-14.35 mm,mm,Microphone: X in local profile frame (mm)
+Microphone_Y,0 mm,mm,Microphone: Y in local profile frame (mm)
+Microphone_Diameter,3.3 mm,mm,Microphone: Diameter in local profile frame (mm)
+Microphone_Z,-0.5 mm,mm,Microphone: Z in local profile frame (mm)
+Microphone_Depth,5.5 mm,mm,Microphone: Depth in local profile frame (mm)
+Microphone_Pocket_Width,8.5 mm,mm,Microphone_Pocket: Width in local profile frame (mm)
+Microphone_Pocket_Height,4 mm,mm,Microphone_Pocket: Height in local profile frame (mm)
+Microphone_Pocket_Z,1.75 mm,mm,Microphone_Pocket: Z in local profile frame (mm)
+Microphone_Pocket_Depth,3.25 mm,mm,Microphone_Pocket: Depth in local profile frame (mm)
+Microphone_Pocket_Radius,0.7 mm,mm,Microphone_Pocket: Radius in local profile frame (mm)
+PCB_Pilot1_Z,1.35 mm,mm,PCB_Pilot1: Z in local profile frame (mm)
+PCB_Pilot2_Z,1.35 mm,mm,PCB_Pilot2: Z in local profile frame (mm)
+USB_C_X,0 mm,mm,USB_C: X in local profile frame (mm)
+USB_C_Y,8.375 mm,mm,USB_C: Y in local profile frame (mm)
+USB_C_Width,13.5 mm,mm,USB_C: Width in local profile frame (mm)
+USB_C_Height,8.2 mm,mm,USB_C: Height in local profile frame (mm)
+USB_C_Z,24.5 mm,mm,USB_C: Z in local profile frame (mm)
+USB_C_Depth,6 mm,mm,USB_C: Depth in local profile frame (mm)
+USB_C_Radius,1 mm,mm,USB_C: Radius in local profile frame (mm)
+Grove_X,0 mm,mm,Grove: X in local profile frame (mm)
+Grove_Y,8.68 mm,mm,Grove: Y in local profile frame (mm)
+Grove_Width,14.2 mm,mm,Grove: Width in local profile frame (mm)
+Grove_Height,8 mm,mm,Grove: Height in local profile frame (mm)
+Grove_Z,-30.5 mm,mm,Grove: Z in local profile frame (mm)
+Grove_Depth,7.5 mm,mm,Grove: Depth in local profile frame (mm)
+Grove_Radius,0.9 mm,mm,Grove: Radius in local profile frame (mm)
+USR3_Z,-0.5 mm,mm,USR3: Z in local profile frame (mm)
+USR3_Depth,5.5 mm,mm,USR3: Depth in local profile frame (mm)
+USR3_Pocket_Z,1.15 mm,mm,USR3_Pocket: Z in local profile frame (mm)
+USR3_Pocket_Depth,3.85 mm,mm,USR3_Pocket: Depth in local profile frame (mm)
+Power_Slider_X,-7.35 mm,mm,Power_Slider: X in local profile frame (mm)
+Power_Slider_Y,6.75 mm,mm,Power_Slider: Y in local profile frame (mm)
+Power_Slider_Width,7.8 mm,mm,Power_Slider: Width in local profile frame (mm)
+Power_Slider_Height,4.2 mm,mm,Power_Slider: Height in local profile frame (mm)
+Power_Slider_Z,-17.4 mm,mm,Power_Slider: Z in local profile frame (mm)
+Power_Slider_Depth,4.7 mm,mm,Power_Slider: Depth in local profile frame (mm)
+Power_Slider_Radius,0.7 mm,mm,Power_Slider: Radius in local profile frame (mm)
+Lanyard_Hole_X,-33 mm,mm,Lanyard_Hole: X in local profile frame (mm)
+Lanyard_Hole_Y,-17.4 mm,mm,Lanyard_Hole: Y in local profile frame (mm)
+Lanyard_Hole_Diameter,5.6 mm,mm,Lanyard_Hole: Diameter in local profile frame (mm)
+Lanyard_Hole_Z,-0.2 mm,mm,Lanyard_Hole: Z in local profile frame (mm)
+Lanyard_Hole_Depth,6.4 mm,mm,Lanyard_Hole: Depth in local profile frame (mm)
+Battery_Divider_X,0 mm,mm,Battery_Divider: X in local profile frame (mm)
+Battery_Divider_Y,-14.4 mm,mm,Battery_Divider: Y in local profile frame (mm)
+Battery_Divider_Width,52.6 mm,mm,Battery_Divider: Width in local profile frame (mm)
+Battery_Divider_Height,1.2 mm,mm,Battery_Divider: Height in local profile frame (mm)
+Battery_Divider_Z,2.2 mm,mm,Battery_Divider: Z in local profile frame (mm)
+Battery_Divider_Depth,33.3 mm,mm,Battery_Divider: Depth in local profile frame (mm)
+Divider_Grove_End_X,-23 mm,mm,Divider_Grove_End: X in local profile frame (mm)
+Divider_Grove_End_Y,-14.4 mm,mm,Divider_Grove_End: Y in local profile frame (mm)
+Divider_Grove_End_Width,8 mm,mm,Divider_Grove_End: Width in local profile frame (mm)
+Divider_Grove_End_Height,1.6 mm,mm,Divider_Grove_End: Height in local profile frame (mm)
+Divider_Grove_End_Z,10.8 mm,mm,Divider_Grove_End: Z in local profile frame (mm)
+Divider_Grove_End_Depth,24.9 mm,mm,Divider_Grove_End: Depth in local profile frame (mm)
+Divider_USB_End_X,23 mm,mm,Divider_USB_End: X in local profile frame (mm)
+Divider_USB_End_Y,-14.4 mm,mm,Divider_USB_End: Y in local profile frame (mm)
+Divider_USB_End_Width,8 mm,mm,Divider_USB_End: Width in local profile frame (mm)
+Divider_USB_End_Height,1.6 mm,mm,Divider_USB_End: Height in local profile frame (mm)
+Divider_USB_End_Z,10.8 mm,mm,Divider_USB_End: Z in local profile frame (mm)
+Divider_USB_End_Depth,24.9 mm,mm,Divider_USB_End: Depth in local profile frame (mm)
+Third_Pilot_Z,4.45 mm,mm,Third_Pilot: Z in local profile frame (mm)
+Third_Head_Relief_Diameter,4.4 mm,mm,Third_Head_Relief: Diameter in local profile frame (mm)
+Third_Head_Relief_Depth,4.9 mm,mm,Third_Head_Relief: Depth in local profile frame (mm)
+Third_Driver_Relief_Diameter,3.2 mm,mm,Third_Driver_Relief: Diameter in local profile frame (mm)
+Speaker_Slot1_X,-9 mm,mm,Speaker_Slot1: X in local profile frame (mm)
+Speaker_Slot1_Y,-1.6 mm,mm,Speaker_Slot1: Y in local profile frame (mm)
+Speaker_Slot1_Width,1.5 mm,mm,Speaker_Slot1: Width in local profile frame (mm)
+Speaker_Slot1_Height,14 mm,mm,Speaker_Slot1: Height in local profile frame (mm)
+Speaker_Slot1_Radius,0.7 mm,mm,Speaker_Slot1: Radius in local profile frame (mm)
+Speaker_Slot2_X,-6 mm,mm,Speaker_Slot2: X in local profile frame (mm)
+Speaker_Slot2_Y,-1.6 mm,mm,Speaker_Slot2: Y in local profile frame (mm)
+Speaker_Slot2_Width,1.5 mm,mm,Speaker_Slot2: Width in local profile frame (mm)
+Speaker_Slot2_Height,14 mm,mm,Speaker_Slot2: Height in local profile frame (mm)
+Speaker_Slot2_Radius,0.7 mm,mm,Speaker_Slot2: Radius in local profile frame (mm)
+Speaker_Slot3_X,-3 mm,mm,Speaker_Slot3: X in local profile frame (mm)
+Speaker_Slot3_Y,-1.6 mm,mm,Speaker_Slot3: Y in local profile frame (mm)
+Speaker_Slot3_Width,1.5 mm,mm,Speaker_Slot3: Width in local profile frame (mm)
+Speaker_Slot3_Height,14 mm,mm,Speaker_Slot3: Height in local profile frame (mm)
+Speaker_Slot3_Radius,0.7 mm,mm,Speaker_Slot3: Radius in local profile frame (mm)
+Speaker_Slot4_X,0 mm,mm,Speaker_Slot4: X in local profile frame (mm)
+Speaker_Slot4_Y,-1.6 mm,mm,Speaker_Slot4: Y in local profile frame (mm)
+Speaker_Slot4_Width,1.5 mm,mm,Speaker_Slot4: Width in local profile frame (mm)
+Speaker_Slot4_Height,14 mm,mm,Speaker_Slot4: Height in local profile frame (mm)
+Speaker_Slot4_Radius,0.7 mm,mm,Speaker_Slot4: Radius in local profile frame (mm)
+Speaker_Slot5_X,3 mm,mm,Speaker_Slot5: X in local profile frame (mm)
+Speaker_Slot5_Y,-1.6 mm,mm,Speaker_Slot5: Y in local profile frame (mm)
+Speaker_Slot5_Width,1.5 mm,mm,Speaker_Slot5: Width in local profile frame (mm)
+Speaker_Slot5_Height,14 mm,mm,Speaker_Slot5: Height in local profile frame (mm)
+Speaker_Slot5_Radius,0.7 mm,mm,Speaker_Slot5: Radius in local profile frame (mm)
+Amp_Vent1_X,11 mm,mm,Amp_Vent1: X in local profile frame (mm)
+Amp_Vent1_Y,-9 mm,mm,Amp_Vent1: Y in local profile frame (mm)
+Amp_Vent1_Width,6 mm,mm,Amp_Vent1: Width in local profile frame (mm)
+Amp_Vent1_Height,1.35 mm,mm,Amp_Vent1: Height in local profile frame (mm)
+Amp_Vent1_Radius,0.65 mm,mm,Amp_Vent1: Radius in local profile frame (mm)
+Amp_Vent2_X,11 mm,mm,Amp_Vent2: X in local profile frame (mm)
+Amp_Vent2_Y,-5 mm,mm,Amp_Vent2: Y in local profile frame (mm)
+Amp_Vent2_Width,6 mm,mm,Amp_Vent2: Width in local profile frame (mm)
+Amp_Vent2_Height,1.35 mm,mm,Amp_Vent2: Height in local profile frame (mm)
+Amp_Vent2_Radius,0.65 mm,mm,Amp_Vent2: Radius in local profile frame (mm)
+Amp_Vent3_X,11 mm,mm,Amp_Vent3: X in local profile frame (mm)
+Amp_Vent3_Y,-1 mm,mm,Amp_Vent3: Y in local profile frame (mm)
+Amp_Vent3_Width,6 mm,mm,Amp_Vent3: Width in local profile frame (mm)
+Amp_Vent3_Height,1.35 mm,mm,Amp_Vent3: Height in local profile frame (mm)
+Amp_Vent3_Radius,0.65 mm,mm,Amp_Vent3: Radius in local profile frame (mm)
+Amp_Vent4_X,11 mm,mm,Amp_Vent4: X in local profile frame (mm)
+Amp_Vent4_Y,3 mm,mm,Amp_Vent4: Y in local profile frame (mm)
+Amp_Vent4_Width,6 mm,mm,Amp_Vent4: Width in local profile frame (mm)
+Amp_Vent4_Height,1.35 mm,mm,Amp_Vent4: Height in local profile frame (mm)
+Amp_Vent4_Radius,0.65 mm,mm,Amp_Vent4: Radius in local profile frame (mm)
+Amp_Vent5_X,11 mm,mm,Amp_Vent5: X in local profile frame (mm)
+Amp_Vent5_Y,7 mm,mm,Amp_Vent5: Y in local profile frame (mm)
+Amp_Vent5_Width,6 mm,mm,Amp_Vent5: Width in local profile frame (mm)
+Amp_Vent5_Height,1.35 mm,mm,Amp_Vent5: Height in local profile frame (mm)
+Amp_Vent5_Radius,0.65 mm,mm,Amp_Vent5: Radius in local profile frame (mm)
+RESET_Access_X,20.45 mm,mm,RESET_Access: X in local profile frame (mm)
+RESET_Access_Y,-5.88 mm,mm,RESET_Access: Y in local profile frame (mm)
+RESET_Access_Width,6 mm,mm,RESET_Access: Width in local profile frame (mm)
+RESET_Access_Height,3.4 mm,mm,RESET_Access: Height in local profile frame (mm)
+RESET_Access_Radius,1.5 mm,mm,RESET_Access: Radius in local profile frame (mm)
+BOOT_Access_X,20.45 mm,mm,BOOT_Access: X in local profile frame (mm)
+BOOT_Access_Y,5.83 mm,mm,BOOT_Access: Y in local profile frame (mm)
+BOOT_Access_Width,6 mm,mm,BOOT_Access: Width in local profile frame (mm)
+BOOT_Access_Height,3.4 mm,mm,BOOT_Access: Height in local profile frame (mm)
+BOOT_Access_Radius,1.5 mm,mm,BOOT_Access: Radius in local profile frame (mm)
+USR1_Activation_Pin_Z,2.05 mm,mm,USR1_Activation_Pin: Z in local profile frame (mm)
+USR1_Activation_Pin_Depth,0.65 mm,mm,USR1_Activation_Pin: Depth in local profile frame (mm)
+USR2_Activation_Pin_Z,2.05 mm,mm,USR2_Activation_Pin: Z in local profile frame (mm)
+USR2_Activation_Pin_Depth,0.65 mm,mm,USR2_Activation_Pin: Depth in local profile frame (mm)
+USR3_Activation_Pin_Z,2.05 mm,mm,USR3_Activation_Pin: Z in local profile frame (mm)
+USR3_Activation_Pin_Depth,1.6 mm,mm,USR3_Activation_Pin: Depth in local profile frame (mm)
+Clamp_Pin_X,-0.35 mm,mm,Clamp_Pin: X in local profile frame (mm)
+Clamp_Pin_Y,10 mm,mm,Clamp_Pin: Y in local profile frame (mm)
+Clamp_Pin_Diameter,2 mm,mm,Clamp_Pin: Diameter in local profile frame (mm)
+Clamp_Pin_Z,4.65 mm,mm,Clamp_Pin: Z in local profile frame (mm)
+Clamp_Pin_Depth,1.45 mm,mm,Clamp_Pin: Depth in local profile frame (mm)
+Clamp_Hole_Z,7.4 mm,mm,Clamp_Hole: Z in local profile frame (mm)
+Clamp_Hole_Depth,2.7 mm,mm,Clamp_Hole: Depth in local profile frame (mm)
+PCB_Outline_X,0 mm,mm,PCB_Outline: X in local profile frame (mm)
+PCB_Outline_Y,0 mm,mm,PCB_Outline: Y in local profile frame (mm)
+PCB_Outline_Width,46.7 mm,mm,PCB_Outline: Width in local profile frame (mm)
+PCB_Outline_Height,25 mm,mm,PCB_Outline: Height in local profile frame (mm)
+PCB_Outline_Z,4.485 mm,mm,PCB_Outline: Z in local profile frame (mm)
+PCB_Outline_Depth,1.51 mm,mm,PCB_Outline: Depth in local profile frame (mm)
+PCB_Actual_Hole1_X,-20.85 mm,mm,PCB_Actual_Hole1: X in local profile frame (mm)
+PCB_Actual_Hole1_Y,-10 mm,mm,PCB_Actual_Hole1: Y in local profile frame (mm)
+PCB_Actual_Hole1_Z,4.4 mm,mm,PCB_Actual_Hole1: Z in local profile frame (mm)
+PCB_Actual_Hole1_Depth,1.7 mm,mm,PCB_Actual_Hole1: Depth in local profile frame (mm)
+PCB_Actual_Hole2_X,-20.85 mm,mm,PCB_Actual_Hole2: X in local profile frame (mm)
+PCB_Actual_Hole2_Y,10 mm,mm,PCB_Actual_Hole2: Y in local profile frame (mm)
+PCB_Actual_Hole2_Z,4.4 mm,mm,PCB_Actual_Hole2: Z in local profile frame (mm)
+PCB_Actual_Hole2_Depth,1.7 mm,mm,PCB_Actual_Hole2: Depth in local profile frame (mm)
+PCB_Actual_Hole3_X,-0.35 mm,mm,PCB_Actual_Hole3: X in local profile frame (mm)
+PCB_Actual_Hole3_Y,-10 mm,mm,PCB_Actual_Hole3: Y in local profile frame (mm)
+PCB_Actual_Hole3_Z,4.4 mm,mm,PCB_Actual_Hole3: Z in local profile frame (mm)
+PCB_Actual_Hole3_Depth,1.7 mm,mm,PCB_Actual_Hole3: Depth in local profile frame (mm)
+PCB_Actual_Hole4_X,-0.35 mm,mm,PCB_Actual_Hole4: X in local profile frame (mm)
+PCB_Actual_Hole4_Y,10 mm,mm,PCB_Actual_Hole4: Y in local profile frame (mm)
+PCB_Actual_Hole4_Z,4.4 mm,mm,PCB_Actual_Hole4: Z in local profile frame (mm)
+PCB_Actual_Hole4_Depth,1.7 mm,mm,PCB_Actual_Hole4: Depth in local profile frame (mm)

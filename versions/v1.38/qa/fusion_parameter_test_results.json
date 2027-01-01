@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n    \"message\": \"PASS LCD one-sided change, other 3 edges and USB-C unchanged {'LCD_Width': '32.9 mm', 'LCD_X': '6.605 mm'}\\nPASS USB-C independent width {'USB_C_Width': '13.9 mm'}\\nPASS USB-C independent horizontal position {'USB_C_X': '0.2 mm'}\\nPASS Grove independent width {'Grove_Width': '14.4 mm'}\\nPASS Shared screw diameter: housing pilot and lid clearance {'Screw_Diameter': '2.4 mm'}\\nPASS Running clearance grows USR bore {'Print_Clearance': '0.35 mm'}\\nPASS Independent USR1 hole location {'USR1_X': '-14.15 mm'}\\nPASS PH2 height; simultaneous divider and shelf cut {'PH2_Height': '9.7 mm'}\\nPASS Front panel thickness and support height linked {'Front_Panel_Thickness': '2.5 mm'}\\nPASS Wall thickness inner cavity only {'Wall_Thickness': '2.5 mm'}\\nPASS lid thickness change and restore\\nPASS USR3 inward flange pocket, independent diameter {'USR3_Pocket_Diameter': '7.2 mm'}\\nAll altered parameters restored; exact original housing volume\\n\",\n    \"success\": true\n}"
+    }
+  ]
+}

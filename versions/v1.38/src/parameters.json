@@ -1,0 +1,922 @@
+{
+  "Case_X": {
+    "expression": "0 mm",
+    "comment": "Front XY datum, housing center X"
+  },
+  "Case_Y": {
+    "expression": "-3.65 mm",
+    "comment": "Front XY datum, housing center Y"
+  },
+  "Case_Length": {
+    "expression": "60 mm",
+    "comment": "Housing length X, excluding lanyard"
+  },
+  "Case_Width": {
+    "expression": "41.1 mm",
+    "comment": "Housing width Y"
+  },
+  "Body_Depth": {
+    "expression": "38 mm",
+    "comment": "Housing front to lid seam Z"
+  },
+  "Wall_Thickness": {
+    "expression": "2.4 mm",
+    "comment": "Long side wall thickness Y"
+  },
+  "End_Wall_Thickness": {
+    "expression": "3.9 mm",
+    "comment": "USB/Grove end wall thickness X"
+  },
+  "Front_Panel_Thickness": {
+    "expression": "2.4 mm",
+    "comment": "Front face thickness Z"
+  },
+  "Lid_Thickness": {
+    "expression": "2.5 mm",
+    "comment": "Back lid thickness Z"
+  },
+  "Case_Corner_Radius": {
+    "expression": "2.4 mm",
+    "comment": "Outer corners radius"
+  },
+  "Lid_Corner_Radius": {
+    "expression": "2.25 mm",
+    "comment": "Lid corners radius"
+  },
+  "Screw_Diameter": {
+    "expression": "2.3 mm",
+    "comment": "Nominal self-tapping screw diameter"
+  },
+  "Screw_Pilot_Diameter": {
+    "expression": "Screw_Diameter - 0.26 mm",
+    "comment": "Pilot hole diameter; verify with print coupon"
+  },
+  "Screw_Boss_Diameter": {
+    "expression": "4.9 mm",
+    "comment": "Ordinary screw boss outside diameter"
+  },
+  "Screw_Clearance_Diameter": {
+    "expression": "Screw_Diameter + 0.7 mm",
+    "comment": "Back lid clearance"
+  },
+  "Clamp_Screw_Clearance_Diameter": {
+    "expression": "Screw_Diameter + 0.4 mm",
+    "comment": "Clamp clearance"
+  },
+  "Print_Clearance": {
+    "expression": "0.3 mm",
+    "comment": "Radial button running clearance, not universal printer compensation"
+  },
+  "Button_Stem_Diameter": {
+    "expression": "4.6 mm",
+    "comment": "Printed button stem diameter"
+  },
+  "Button_Flange_Diameter": {
+    "expression": "6.3 mm",
+    "comment": "Printed captive flange diameter"
+  },
+  "Button_Pin_Diameter": {
+    "expression": "2.1 mm",
+    "comment": "Printed activation tip diameter"
+  },
+  "Button_Bore_Diameter": {
+    "expression": "Button_Stem_Diameter + 2 * Print_Clearance",
+    "comment": "Running bore diameter"
+  },
+  "Button_Flange_Pocket_Diameter": {
+    "expression": "Button_Flange_Diameter + 2 * (Print_Clearance + 0.05 mm)",
+    "comment": "Captive flange relief diameter"
+  },
+  "PCB_Mount_Height": {
+    "expression": "4.48 mm",
+    "comment": "Top of PCB support posts"
+  },
+  "LCD_X": {
+    "expression": "6.705 mm",
+    "comment": "Front window center X"
+  },
+  "LCD_Y": {
+    "expression": "0 mm",
+    "comment": "Front window center Y"
+  },
+  "LCD_Width": {
+    "expression": "33.1 mm",
+    "comment": "Front window total X width"
+  },
+  "LCD_Height": {
+    "expression": "19 mm",
+    "comment": "Front window total Y height"
+  },
+  "LCD_Radius": {
+    "expression": "0.2 mm",
+    "comment": "Front window corner radius"
+  },
+  "LCD_Z": {
+    "expression": "-0.5 mm",
+    "comment": "Cut start Z, slight overrun in front"
+  },
+  "LCD_Depth": {
+    "expression": "Front_Panel_Thickness + 3.1 mm",
+    "comment": "Extruded cut depth"
+  },
+  "USR3_X": {
+    "expression": "-15.05 mm",
+    "comment": "Button-side face horizontal coordinate global X"
+  },
+  "USR3_Y": {
+    "expression": "7.55 mm",
+    "comment": "Button-side face vertical coordinate global Z"
+  },
+  "PH2_X": {
+    "expression": "-9.3 mm",
+    "comment": "Divider passage location global X"
+  },
+  "PH2_Y": {
+    "expression": "11.55 mm",
+    "comment": "Divider passage center height global Z"
+  },
+  "PH2_Width": {
+    "expression": "11.8 mm",
+    "comment": "Divider passage X width"
+  },
+  "PH2_Height": {
+    "expression": "9.5 mm",
+    "comment": "Divider passage Z height"
+  },
+  "PH2_Depth": {
+    "expression": "2.95 mm",
+    "comment": "Through divider and adjacent carrier ledge, Y"
+  },
+  "PH2_Divider_Depth": {
+    "expression": "1.6 mm",
+    "comment": "Initial divider cut depth Y"
+  },
+  "PH2_Cut_Y": {
+    "expression": "-13.725 mm",
+    "comment": "Through ledge cut center global Y"
+  },
+  "PH2_Divider_Cut_Y": {
+    "expression": "-14.4 mm",
+    "comment": "Initial divider cut center global Y"
+  },
+  "Third_Screw_X": {
+    "expression": "-0.35 mm",
+    "comment": "Third screw center X, external of PCB"
+  },
+  "Third_Screw_Y": {
+    "expression": "13.85 mm",
+    "comment": "Third screw center Y"
+  },
+  "Third_Screw_Boss_Height": {
+    "expression": "7.5 mm",
+    "comment": "Third screw boss top Z"
+  },
+  "Third_Screw_Boss_Diameter": {
+    "expression": "5.3 mm",
+    "comment": "Third screw boss outside diameter"
+  },
+  "LCD_Actual_Width": {
+    "expression": "32.17 mm",
+    "comment": "Measured LCD envelope, reference only"
+  },
+  "LCD_Actual_Height": {
+    "expression": "17.62 mm",
+    "comment": "Measured LCD envelope, reference only"
+  },
+  "LCD_Actual_X": {
+    "expression": "6.705 mm",
+    "comment": "Assumed physical LCD center X, fit photo"
+  },
+  "LCD_Actual_Y": {
+    "expression": "0 mm",
+    "comment": "Assumed physical LCD center Y, fit photo"
+  },
+  "PCB_Hole_Diameter": {
+    "expression": "2.5 mm",
+    "comment": "Manufacturer PCB nominal mounting hole diameter"
+  },
+  "PCB_Screw1_X": {
+    "expression": "-20.85 mm",
+    "comment": "Housing PCB screw 1 center X"
+  },
+  "PCB_Screw1_Y": {
+    "expression": "-10 mm",
+    "comment": "Housing PCB screw 1 center Y"
+  },
+  "PCB_Screw2_X": {
+    "expression": "-20.85 mm",
+    "comment": "Housing PCB screw 2 center X"
+  },
+  "PCB_Screw2_Y": {
+    "expression": "10 mm",
+    "comment": "Housing PCB screw 2 center Y"
+  },
+  "Lid_Screw1_X": {
+    "expression": "-27.4 mm",
+    "comment": "Back lid and housing screw 1 center X"
+  },
+  "Lid_Screw1_Y": {
+    "expression": "-9 mm",
+    "comment": "Back lid and housing screw 1 center Y"
+  },
+  "Lid_Screw2_X": {
+    "expression": "-27.4 mm",
+    "comment": "Back lid and housing screw 2 center X"
+  },
+  "Lid_Screw2_Y": {
+    "expression": "9 mm",
+    "comment": "Back lid and housing screw 2 center Y"
+  },
+  "Lid_Screw3_X": {
+    "expression": "27.4 mm",
+    "comment": "Back lid and housing screw 3 center X"
+  },
+  "Lid_Screw3_Y": {
+    "expression": "-9 mm",
+    "comment": "Back lid and housing screw 3 center Y"
+  },
+  "Lid_Screw4_X": {
+    "expression": "27.4 mm",
+    "comment": "Back lid and housing screw 4 center X"
+  },
+  "Lid_Screw4_Y": {
+    "expression": "9 mm",
+    "comment": "Back lid and housing screw 4 center Y"
+  },
+  "USR1_X": {
+    "expression": "-14.35 mm",
+    "comment": "Front USR1 hole center X"
+  },
+  "USR1_Y": {
+    "expression": "-7 mm",
+    "comment": "Front USR1 hole center Y"
+  },
+  "USR2_X": {
+    "expression": "-14.35 mm",
+    "comment": "Front USR2 hole center X"
+  },
+  "USR2_Y": {
+    "expression": "7 mm",
+    "comment": "Front USR2 hole center Y"
+  },
+  "USR1_Z": {
+    "expression": "-0.5 mm",
+    "comment": "USR1: Z in local profile frame (mm)"
+  },
+  "USR1_Pocket_Z": {
+    "expression": "1.15 mm",
+    "comment": "USR1_Pocket: Z in local profile frame (mm)"
+  },
+  "USR1_Pocket_Depth": {
+    "expression": "3.85 mm",
+    "comment": "USR1_Pocket: Depth in local profile frame (mm)"
+  },
+  "USR2_Z": {
+    "expression": "-0.5 mm",
+    "comment": "USR2: Z in local profile frame (mm)"
+  },
+  "USR2_Pocket_Z": {
+    "expression": "1.15 mm",
+    "comment": "USR2_Pocket: Z in local profile frame (mm)"
+  },
+  "USR2_Pocket_Depth": {
+    "expression": "3.85 mm",
+    "comment": "USR2_Pocket: Depth in local profile frame (mm)"
+  },
+  "Microphone_X": {
+    "expression": "-14.35 mm",
+    "comment": "Microphone: X in local profile frame (mm)"
+  },
+  "Microphone_Y": {
+    "expression": "0 mm",
+    "comment": "Microphone: Y in local profile frame (mm)"
+  },
+  "Microphone_Diameter": {
+    "expression": "3.3 mm",
+    "comment": "Microphone: Diameter in local profile frame (mm)"
+  },
+  "Microphone_Z": {
+    "expression": "-0.5 mm",
+    "comment": "Microphone: Z in local profile frame (mm)"
+  },
+  "Microphone_Depth": {
+    "expression": "5.5 mm",
+    "comment": "Microphone: Depth in local profile frame (mm)"
+  },
+  "Microphone_Pocket_Width": {
+    "expression": "8.5 mm",
+    "comment": "Microphone_Pocket: Width in local profile frame (mm)"
+  },
+  "Microphone_Pocket_Height": {
+    "expression": "4 mm",
+    "comment": "Microphone_Pocket: Height in local profile frame (mm)"
+  },
+  "Microphone_Pocket_Z": {
+    "expression": "1.75 mm",
+    "comment": "Microphone_Pocket: Z in local profile frame (mm)"
+  },
+  "Microphone_Pocket_Depth": {
+    "expression": "3.25 mm",
+    "comment": "Microphone_Pocket: Depth in local profile frame (mm)"
+  },
+  "Microphone_Pocket_Radius": {
+    "expression": "0.7 mm",
+    "comment": "Microphone_Pocket: Radius in local profile frame (mm)"
+  },
+  "PCB_Pilot1_Z": {
+    "expression": "1.35 mm",
+    "comment": "PCB_Pilot1: Z in local profile frame (mm)"
+  },
+  "PCB_Pilot2_Z": {
+    "expression": "1.35 mm",
+    "comment": "PCB_Pilot2: Z in local profile frame (mm)"
+  },
+  "USB_C_X": {
+    "expression": "0 mm",
+    "comment": "USB_C: X in local profile frame (mm)"
+  },
+  "USB_C_Y": {
+    "expression": "8.375 mm",
+    "comment": "USB_C: Y in local profile frame (mm)"
+  },
+  "USB_C_Width": {
+    "expression": "13.5 mm",
+    "comment": "USB_C: Width in local profile frame (mm)"
+  },
+  "USB_C_Height": {
+    "expression": "8.2 mm",
+    "comment": "USB_C: Height in local profile frame (mm)"
+  },
+  "USB_C_Z": {
+    "expression": "24.5 mm",
+    "comment": "USB_C: Z in local profile frame (mm)"
+  },
+  "USB_C_Depth": {
+    "expression": "6 mm",
+    "comment": "USB_C: Depth in local profile frame (mm)"
+  },
+  "USB_C_Radius": {
+    "expression": "1 mm",
+    "comment": "USB_C: Radius in local profile frame (mm)"
+  },
+  "Grove_X": {
+    "expression": "0 mm",
+    "comment": "Grove: X in local profile frame (mm)"
+  },
+  "Grove_Y": {
+    "expression": "8.68 mm",
+    "comment": "Grove: Y in local profile frame (mm)"
+  },
+  "Grove_Width": {
+    "expression": "14.2 mm",
+    "comment": "Grove: Width in local profile frame (mm)"
+  },
+  "Grove_Height": {
+    "expression": "8 mm",
+    "comment": "Grove: Height in local profile frame (mm)"
+  },
+  "Grove_Z": {
+    "expression": "-30.5 mm",
+    "comment": "Grove: Z in local profile frame (mm)"
+  },
+  "Grove_Depth": {
+    "expression": "7.5 mm",
+    "comment": "Grove: Depth in local profile frame (mm)"
+  },
+  "Grove_Radius": {
+    "expression": "0.9 mm",
+    "comment": "Grove: Radius in local profile frame (mm)"
+  },
+  "USR3_Z": {
+    "expression": "-0.5 mm",
+    "comment": "USR3: Z in local profile frame (mm)"
+  },
+  "USR3_Depth": {
+    "expression": "5.5 mm",
+    "comment": "USR3: Depth in local profile frame (mm)"
+  },
+  "USR3_Pocket_Z": {
+    "expression": "1.15 mm",
+    "comment": "USR3_Pocket: Z in local profile frame (mm)"
+  },
+  "USR3_Pocket_Depth": {
+    "expression": "3.85 mm",
+    "comment": "USR3_Pocket: Depth in local profile frame (mm)"
+  },
+  "Power_Slider_X": {
+    "expression": "-7.35 mm",
+    "comment": "Power_Slider: X in local profile frame (mm)"
+  },
+  "Power_Slider_Y": {
+    "expression": "6.75 mm",
+    "comment": "Power_Slider: Y in local profile frame (mm)"
+  },
+  "Power_Slider_Width": {
+    "expression": "7.8 mm",
+    "comment": "Power_Slider: Width in local profile frame (mm)"
+  },
+  "Power_Slider_Height": {
+    "expression": "4.2 mm",
+    "comment": "Power_Slider: Height in local profile frame (mm)"
+  },
+  "Power_Slider_Z": {
+    "expression": "-17.4 mm",
+    "comment": "Power_Slider: Z in local profile frame (mm)"
+  },
+  "Power_Slider_Depth": {
+    "expression": "4.7 mm",
+    "comment": "Power_Slider: Depth in local profile frame (mm)"
+  },
+  "Power_Slider_Radius": {
+    "expression": "0.7 mm",
+    "comment": "Power_Slider: Radius in local profile frame (mm)"
+  },
+  "Lanyard_Hole_X": {
+    "expression": "-33 mm",
+    "comment": "Lanyard_Hole: X in local profile frame (mm)"
+  },
+  "Lanyard_Hole_Y": {
+    "expression": "-17.4 mm",
+    "comment": "Lanyard_Hole: Y in local profile frame (mm)"
+  },
+  "Lanyard_Hole_Diameter": {
+    "expression": "5.6 mm",
+    "comment": "Lanyard_Hole: Diameter in local profile frame (mm)"
+  },
+  "Lanyard_Hole_Z": {
+    "expression": "-0.2 mm",
+    "comment": "Lanyard_Hole: Z in local profile frame (mm)"
+  },
+  "Lanyard_Hole_Depth": {
+    "expression": "6.4 mm",
+    "comment": "Lanyard_Hole: Depth in local profile frame (mm)"
+  },
+  "Battery_Divider_X": {
+    "expression": "0 mm",
+    "comment": "Battery_Divider: X in local profile frame (mm)"
+  },
+  "Battery_Divider_Y": {
+    "expression": "-14.4 mm",
+    "comment": "Battery_Divider: Y in local profile frame (mm)"
+  },
+  "Battery_Divider_Width": {
+    "expression": "52.6 mm",
+    "comment": "Battery_Divider: Width in local profile frame (mm)"
+  },
+  "Battery_Divider_Height": {
+    "expression": "1.2 mm",
+    "comment": "Battery_Divider: Height in local profile frame (mm)"
+  },
+  "Battery_Divider_Z": {
+    "expression": "2.2 mm",
+    "comment": "Battery_Divider: Z in local profile frame (mm)"
+  },
+  "Battery_Divider_Depth": {
+    "expression": "33.3 mm",
+    "comment": "Battery_Divider: Depth in local profile frame (mm)"
+  },
+  "Divider_Grove_End_X": {
+    "expression": "-23 mm",
+    "comment": "Divider_Grove_End: X in local profile frame (mm)"
+  },
+  "Divider_Grove_End_Y": {
+    "expression": "-14.4 mm",
+    "comment": "Divider_Grove_End: Y in local profile frame (mm)"
+  },
+  "Divider_Grove_End_Width": {
+    "expression": "8 mm",
+    "comment": "Divider_Grove_End: Width in local profile frame (mm)"
+  },
+  "Divider_Grove_End_Height": {
+    "expression": "1.6 mm",
+    "comment": "Divider_Grove_End: Height in local profile frame (mm)"
+  },
+  "Divider_Grove_End_Z": {
+    "expression": "10.8 mm",
+    "comment": "Divider_Grove_End: Z in local profile frame (mm)"
+  },
+  "Divider_Grove_End_Depth": {
+    "expression": "24.9 mm",
+    "comment": "Divider_Grove_End: Depth in local profile frame (mm)"
+  },
+  "Divider_USB_End_X": {
+    "expression": "23 mm",
+    "comment": "Divider_USB_End: X in local profile frame (mm)"
+  },
+  "Divider_USB_End_Y": {
+    "expression": "-14.4 mm",
+    "comment": "Divider_USB_End: Y in local profile frame (mm)"
+  },
+  "Divider_USB_End_Width": {
+    "expression": "8 mm",
+    "comment": "Divider_USB_End: Width in local profile frame (mm)"
+  },
+  "Divider_USB_End_Height": {
+    "expression": "1.6 mm",
+    "comment": "Divider_USB_End: Height in local profile frame (mm)"
+  },
+  "Divider_USB_End_Z": {
+    "expression": "10.8 mm",
+    "comment": "Divider_USB_End: Z in local profile frame (mm)"
+  },
+  "Divider_USB_End_Depth": {
+    "expression": "24.9 mm",
+    "comment": "Divider_USB_End: Depth in local profile frame (mm)"
+  },
+  "Third_Pilot_Z": {
+    "expression": "4.45 mm",
+    "comment": "Third_Pilot: Z in local profile frame (mm)"
+  },
+  "Third_Head_Relief_Diameter": {
+    "expression": "4.4 mm",
+    "comment": "Third_Head_Relief: Diameter in local profile frame (mm)"
+  },
+  "Third_Head_Relief_Depth": {
+    "expression": "4.9 mm",
+    "comment": "Third_Head_Relief: Depth in local profile frame (mm)"
+  },
+  "Third_Driver_Relief_Diameter": {
+    "expression": "3.2 mm",
+    "comment": "Third_Driver_Relief: Diameter in local profile frame (mm)"
+  },
+  "Speaker_Slot1_X": {
+    "expression": "-9 mm",
+    "comment": "Speaker_Slot1: X in local profile frame (mm)"
+  },
+  "Speaker_Slot1_Y": {
+    "expression": "-1.6 mm",
+    "comment": "Speaker_Slot1: Y in local profile frame (mm)"
+  },
+  "Speaker_Slot1_Width": {
+    "expression": "1.5 mm",
+    "comment": "Speaker_Slot1: Width in local profile frame (mm)"
+  },
+  "Speaker_Slot1_Height": {
+    "expression": "14 mm",
+    "comment": "Speaker_Slot1: Height in local profile frame (mm)"
+  },
+  "Speaker_Slot1_Radius": {
+    "expression": "0.7 mm",
+    "comment": "Speaker_Slot1: Radius in local profile frame (mm)"
+  },
+  "Speaker_Slot2_X": {
+    "expression": "-6 mm",
+    "comment": "Speaker_Slot2: X in local profile frame (mm)"
+  },
+  "Speaker_Slot2_Y": {
+    "expression": "-1.6 mm",
+    "comment": "Speaker_Slot2: Y in local profile frame (mm)"
+  },
+  "Speaker_Slot2_Width": {
+    "expression": "1.5 mm",
+    "comment": "Speaker_Slot2: Width in local profile frame (mm)"
+  },
+  "Speaker_Slot2_Height": {
+    "expression": "14 mm",
+    "comment": "Speaker_Slot2: Height in local profile frame (mm)"
+  },
+  "Speaker_Slot2_Radius": {
+    "expression": "0.7 mm",
+    "comment": "Speaker_Slot2: Radius in local profile frame (mm)"
+  },
+  "Speaker_Slot3_X": {
+    "expression": "-3 mm",
+    "comment": "Speaker_Slot3: X in local profile frame (mm)"
+  },
+  "Speaker_Slot3_Y": {
+    "expression": "-1.6 mm",
+    "comment": "Speaker_Slot3: Y in local profile frame (mm)"
+  },
+  "Speaker_Slot3_Width": {
+    "expression": "1.5 mm",
+    "comment": "Speaker_Slot3: Width in local profile frame (mm)"
+  },
+  "Speaker_Slot3_Height": {
+    "expression": "14 mm",
+    "comment": "Speaker_Slot3: Height in local profile frame (mm)"
+  },
+  "Speaker_Slot3_Radius": {
+    "expression": "0.7 mm",
+    "comment": "Speaker_Slot3: Radius in local profile frame (mm)"
+  },
+  "Speaker_Slot4_X": {
+    "expression": "0 mm",
+    "comment": "Speaker_Slot4: X in local profile frame (mm)"
+  },
+  "Speaker_Slot4_Y": {
+    "expression": "-1.6 mm",
+    "comment": "Speaker_Slot4: Y in local profile frame (mm)"
+  },
+  "Speaker_Slot4_Width": {
+    "expression": "1.5 mm",
+    "comment": "Speaker_Slot4: Width in local profile frame (mm)"
+  },
+  "Speaker_Slot4_Height": {
+    "expression": "14 mm",
+    "comment": "Speaker_Slot4: Height in local profile frame (mm)"
+  },
+  "Speaker_Slot4_Radius": {
+    "expression": "0.7 mm",
+    "comment": "Speaker_Slot4: Radius in local profile frame (mm)"
+  },
+  "Speaker_Slot5_X": {
+    "expression": "3 mm",
+    "comment": "Speaker_Slot5: X in local profile frame (mm)"
+  },
+  "Speaker_Slot5_Y": {
+    "expression": "-1.6 mm",
+    "comment": "Speaker_Slot5: Y in local profile frame (mm)"
+  },
+  "Speaker_Slot5_Width": {
+    "expression": "1.5 mm",
+    "comment": "Speaker_Slot5: Width in local profile frame (mm)"
+  },
+  "Speaker_Slot5_Height": {
+    "expression": "14 mm",
+    "comment": "Speaker_Slot5: Height in local profile frame (mm)"
+  },
+  "Speaker_Slot5_Radius": {
+    "expression": "0.7 mm",
+    "comment": "Speaker_Slot5: Radius in local profile frame (mm)"
+  },
+  "Amp_Vent1_X": {
+    "expression": "11 mm",
+    "comment": "Amp_Vent1: X in local profile frame (mm)"
+  },
+  "Amp_Vent1_Y": {
+    "expression": "-9 mm",
+    "comment": "Amp_Vent1: Y in local profile frame (mm)"
+  },
+  "Amp_Vent1_Width": {
+    "expression": "6 mm",
+    "comment": "Amp_Vent1: Width in local profile frame (mm)"
+  },
+  "Amp_Vent1_Height": {
+    "expression": "1.35 mm",
+    "comment": "Amp_Vent1: Height in local profile frame (mm)"
+  },
+  "Amp_Vent1_Radius": {
+    "expression": "0.65 mm",
+    "comment": "Amp_Vent1: Radius in local profile frame (mm)"
+  },
+  "Amp_Vent2_X": {
+    "expression": "11 mm",
+    "comment": "Amp_Vent2: X in local profile frame (mm)"
+  },
+  "Amp_Vent2_Y": {
+    "expression": "-5 mm",
+    "comment": "Amp_Vent2: Y in local profile frame (mm)"
+  },
+  "Amp_Vent2_Width": {
+    "expression": "6 mm",
+    "comment": "Amp_Vent2: Width in local profile frame (mm)"
+  },
+  "Amp_Vent2_Height": {
+    "expression": "1.35 mm",
+    "comment": "Amp_Vent2: Height in local profile frame (mm)"
+  },
+  "Amp_Vent2_Radius": {
+    "expression": "0.65 mm",
+    "comment": "Amp_Vent2: Radius in local profile frame (mm)"
+  },
+  "Amp_Vent3_X": {
+    "expression": "11 mm",
+    "comment": "Amp_Vent3: X in local profile frame (mm)"
+  },
+  "Amp_Vent3_Y": {
+    "expression": "-1 mm",
+    "comment": "Amp_Vent3: Y in local profile frame (mm)"
+  },
+  "Amp_Vent3_Width": {
+    "expression": "6 mm",
+    "comment": "Amp_Vent3: Width in local profile frame (mm)"
+  },
+  "Amp_Vent3_Height": {
+    "expression": "1.35 mm",
+    "comment": "Amp_Vent3: Height in local profile frame (mm)"
+  },
+  "Amp_Vent3_Radius": {
+    "expression": "0.65 mm",
+    "comment": "Amp_Vent3: Radius in local profile frame (mm)"
+  },
+  "Amp_Vent4_X": {
+    "expression": "11 mm",
+    "comment": "Amp_Vent4: X in local profile frame (mm)"
+  },
+  "Amp_Vent4_Y": {
+    "expression": "3 mm",
+    "comment": "Amp_Vent4: Y in local profile frame (mm)"
+  },
+  "Amp_Vent4_Width": {
+    "expression": "6 mm",
+    "comment": "Amp_Vent4: Width in local profile frame (mm)"
+  },
+  "Amp_Vent4_Height": {
+    "expression": "1.35 mm",
+    "comment": "Amp_Vent4: Height in local profile frame (mm)"
+  },
+  "Amp_Vent4_Radius": {
+    "expression": "0.65 mm",
+    "comment": "Amp_Vent4: Radius in local profile frame (mm)"
+  },
+  "Amp_Vent5_X": {
+    "expression": "11 mm",
+    "comment": "Amp_Vent5: X in local profile frame (mm)"
+  },
+  "Amp_Vent5_Y": {
+    "expression": "7 mm",
+    "comment": "Amp_Vent5: Y in local profile frame (mm)"
+  },
+  "Amp_Vent5_Width": {
+    "expression": "6 mm",
+    "comment": "Amp_Vent5: Width in local profile frame (mm)"
+  },
+  "Amp_Vent5_Height": {
+    "expression": "1.35 mm",
+    "comment": "Amp_Vent5: Height in local profile frame (mm)"
+  },
+  "Amp_Vent5_Radius": {
+    "expression": "0.65 mm",
+    "comment": "Amp_Vent5: Radius in local profile frame (mm)"
+  },
+  "RESET_Access_X": {
+    "expression": "20.45 mm",
+    "comment": "RESET_Access: X in local profile frame (mm)"
+  },
+  "RESET_Access_Y": {
+    "expression": "-5.88 mm",
+    "comment": "RESET_Access: Y in local profile frame (mm)"
+  },
+  "RESET_Access_Width": {
+    "expression": "6 mm",
+    "comment": "RESET_Access: Width in local profile frame (mm)"
+  },
+  "RESET_Access_Height": {
+    "expression": "3.4 mm",
+    "comment": "RESET_Access: Height in local profile frame (mm)"
+  },
+  "RESET_Access_Radius": {
+    "expression": "1.5 mm",
+    "comment": "RESET_Access: Radius in local profile frame (mm)"
+  },
+  "BOOT_Access_X": {
+    "expression": "20.45 mm",
+    "comment": "BOOT_Access: X in local profile frame (mm)"
+  },
+  "BOOT_Access_Y": {
+    "expression": "5.83 mm",
+    "comment": "BOOT_Access: Y in local profile frame (mm)"
+  },
+  "BOOT_Access_Width": {
+    "expression": "6 mm",
+    "comment": "BOOT_Access: Width in local profile frame (mm)"
+  },
+  "BOOT_Access_Height": {
+    "expression": "3.4 mm",
+    "comment": "BOOT_Access: Height in local profile frame (mm)"
+  },
+  "BOOT_Access_Radius": {
+    "expression": "1.5 mm",
+    "comment": "BOOT_Access: Radius in local profile frame (mm)"
+  },
+  "USR1_Activation_Pin_Z": {
+    "expression": "2.05 mm",
+    "comment": "USR1_Activation_Pin: Z in local profile frame (mm)"
+  },
+  "USR1_Activation_Pin_Depth": {
+    "expression": "0.65 mm",
+    "comment": "USR1_Activation_Pin: Depth in local profile frame (mm)"
+  },
+  "USR2_Activation_Pin_Z": {
+    "expression": "2.05 mm",
+    "comment": "USR2_Activation_Pin: Z in local profile frame (mm)"
+  },
+  "USR2_Activation_Pin_Depth": {
+    "expression": "0.65 mm",
+    "comment": "USR2_Activation_Pin: Depth in local profile frame (mm)"
+  },
+  "USR3_Activation_Pin_Z": {
+    "expression": "2.05 mm",
+    "comment": "USR3_Activation_Pin: Z in local profile frame (mm)"
+  },
+  "USR3_Activation_Pin_Depth": {
+    "expression": "1.6 mm",
+    "comment": "USR3_Activation_Pin: Depth in local profile frame (mm)"
+  },
+  "Clamp_Pin_X": {
+    "expression": "-0.35 mm",
+    "comment": "Clamp_Pin: X in local profile frame (mm)"
+  },
+  "Clamp_Pin_Y": {
+    "expression": "10 mm",
+    "comment": "Clamp_Pin: Y in local profile frame (mm)"
+  },
+  "Clamp_Pin_Diameter": {
+    "expression": "2 mm",
+    "comment": "Clamp_Pin: Diameter in local profile frame (mm)"
+  },
+  "Clamp_Pin_Z": {
+    "expression": "4.65 mm",
+    "comment": "Clamp_Pin: Z in local profile frame (mm)"
+  },
+  "Clamp_Pin_Depth": {
+    "expression": "1.45 mm",
+    "comment": "Clamp_Pin: Depth in local profile frame (mm)"
+  },
+  "Clamp_Hole_Z": {
+    "expression": "7.4 mm",
+    "comment": "Clamp_Hole: Z in local profile frame (mm)"
+  },
+  "Clamp_Hole_Depth": {
+    "expression": "2.7 mm",
+    "comment": "Clamp_Hole: Depth in local profile frame (mm)"
+  },
+  "PCB_Outline_X": {
+    "expression": "0 mm",
+    "comment": "PCB_Outline: X in local profile frame (mm)"
+  },
+  "PCB_Outline_Y": {
+    "expression": "0 mm",
+    "comment": "PCB_Outline: Y in local profile frame (mm)"
+  },
+  "PCB_Outline_Width": {
+    "expression": "46.7 mm",
+    "comment": "PCB_Outline: Width in local profile frame (mm)"
+  },
+  "PCB_Outline_Height": {
+    "expression": "25 mm",
+    "comment": "PCB_Outline: Height in local profile frame (mm)"
+  },
+  "PCB_Outline_Z": {
+    "expression": "4.485 mm",
+    "comment": "PCB_Outline: Z in local profile frame (mm)"
+  },
+  "PCB_Outline_Depth": {
+    "expression": "1.51 mm",
+    "comment": "PCB_Outline: Depth in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole1_X": {
+    "expression": "-20.85 mm",
+    "comment": "PCB_Actual_Hole1: X in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole1_Y": {
+    "expression": "-10 mm",
+    "comment": "PCB_Actual_Hole1: Y in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole1_Z": {
+    "expression": "4.4 mm",
+    "comment": "PCB_Actual_Hole1: Z in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole1_Depth": {
+    "expression": "1.7 mm",
+    "comment": "PCB_Actual_Hole1: Depth in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole2_X": {
+    "expression": "-20.85 mm",
+    "comment": "PCB_Actual_Hole2: X in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole2_Y": {
+    "expression": "10 mm",
+    "comment": "PCB_Actual_Hole2: Y in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole2_Z": {
+    "expression": "4.4 mm",
+    "comment": "PCB_Actual_Hole2: Z in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole2_Depth": {
+    "expression": "1.7 mm",
+    "comment": "PCB_Actual_Hole2: Depth in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole3_X": {
+    "expression": "-0.35 mm",
+    "comment": "PCB_Actual_Hole3: X in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole3_Y": {
+    "expression": "-10 mm",
+    "comment": "PCB_Actual_Hole3: Y in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole3_Z": {
+    "expression": "4.4 mm",
+    "comment": "PCB_Actual_Hole3: Z in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole3_Depth": {
+    "expression": "1.7 mm",
+    "comment": "PCB_Actual_Hole3: Depth in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole4_X": {
+    "expression": "-0.35 mm",
+    "comment": "PCB_Actual_Hole4: X in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole4_Y": {
+    "expression": "10 mm",
+    "comment": "PCB_Actual_Hole4: Y in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole4_Z": {
+    "expression": "4.4 mm",
+    "comment": "PCB_Actual_Hole4: Z in local profile frame (mm)"
+  },
+  "PCB_Actual_Hole4_Depth": {
+    "expression": "1.7 mm",
+    "comment": "PCB_Actual_Hole4: Depth in local profile frame (mm)"
+  }
+}

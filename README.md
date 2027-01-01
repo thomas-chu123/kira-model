@@ -7,6 +7,9 @@ KIRA AI Assistant 自製小型外殼系列。每版獨立，保留可編輯 CAD 
 | [v1.1](versions/v1.1/README_zh-TW.md) | 三層堆疊窄版 | 57 × 40.5 × 39.5 mm | 67 mm |
 | [v1.2](versions/v1.2/README_zh-TW.md) | 新增 XIAO ESP32-S3 Sense 攝影機，獨立 USB-C | 62 × 40.5 × 39.5 mm | 72 mm |
 | [v1.3](versions/v1.3/README_zh-TW.md) | v1.1 試裝校正、三活動按鍵、螺絲後蓋 | 60 × 40.5 × 40.5 mm | 68.5 mm |
+| [v1.38](versions/v1.38/README_zh-TW.md) | Fusion 原生驅動參數、35 獨立元件、三螺絲壓板 | 60 × 41.1 × 40.5 mm | 68.5 mm |
+
+**目前最新版：[v1.38](versions/v1.38/README_zh-TW.md)**（278 個原生使用者參數、35 個具名元件；尺寸維持 v1.36 三螺絲版）。先以 F3D 修改參數、檢查干涉、局部試印，再匯出正式列印檔。
 
 **v1.3 先印前半部試裝件，確認主板實測偏差後再印正式殼。**
 
