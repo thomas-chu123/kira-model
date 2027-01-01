@@ -1,0 +1,18 @@
+official rigid STEP surface intersections body 0 []
+official rigid STEP surface intersections lid 0 []
+official rigid STEP surface intersections button0 0 []
+official rigid STEP surface intersections button1 0 []
+official rigid STEP surface intersections button2 0 []
+PCB insertion path 106 overlaps 0 []
+USB-C blocked 0 of 81
+Grove blocked 0 of 81
+USR3 blocked shell rays 0 of 9
+power slider blocked shell rays 0 of 9
+01_KIRA_v1.3_body.stl faces 16382 degenerate 0 nonmanifold 0 min z 0.0
+02_KIRA_v1.3_screw_lid.stl faces 8932 degenerate 0 nonmanifold 0 min z -7.380641067658133e-15
+03_USR1_USR2_button_print2.stl faces 1760 degenerate 0 nonmanifold 0 min z 0.0
+04_USR3_side_button.stl faces 1760 degenerate 0 nonmanifold 0 min z 0.0
+Blender 4.3.2
+
+Blender quit
+Fit gauge: 12794 faces; 0 nonmanifold edges; 0 degenerate

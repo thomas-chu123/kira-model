@@ -1,0 +1,27 @@
+Cannot create cache home directory: '/home/agent/.cache/ezdxf', cache files will not be saved.
+See also issue https://github.com/mozman/ezdxf/issues/923.
+01_KIRA_v1.3_body valid True solids 1 bbox (68.502, 40.502, 38.002)
+02_KIRA_v1.3_screw_lid valid True solids 1 bbox (59.701, 40.201, 3.401)
+03_USR1_USR2_button_print2 valid True solids 1 bbox (6.316, 6.314, 3.351)
+04_USR3_side_button valid True solids 1 bbox (6.316, 6.314, 4.301)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+body/lid overlap 0.0
+button 0 travel 0 shell overlap 0.0
+button 0 travel 0.2 shell overlap 0.0
+button 0 travel 0.4 shell overlap 0.0
+button 0 travel 0.6 shell overlap 0.0
+button 1 travel 0 shell overlap 0.0
+button 1 travel 0.2 shell overlap 0.0
+button 1 travel 0.4 shell overlap 0.0
+button 1 travel 0.6 shell overlap 0.0
+button 2 travel 0 shell overlap 0.0
+button 2 travel 0.2 shell overlap 0.0
+button 2 travel 0.4 shell overlap 0.0
+button 2 travel 0.6 shell overlap 0.0
+battery body/lid overlap 0.0 0.0
+battery insertion overlaps 0 []
+speaker body/lid overlap 0.0 0.0
+speaker insertion overlaps 0 []
+amp body/lid overlap 0.0 0.0
+amp insertion overlaps 0 []
